@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: presentación EXP-1 "Sistema analizado: Spotify" (diapositivas 15–16 y 20).
+\begin{hojadecampo}
+\identificacion{Grupo 4}{Muñoz Vera Melanie Michelle}{EXP-1 — Sistema analizado: Spotify}{26/11/2026}{13:50}{14:30}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{Las láminas 15–16 explican detección de fallos en perímetro (Envoy), límites de memoria en Kubernetes y recuperación ante la caída del 16 de abril de 2025 (12:20–15:45 UTC), detallando cadena causal y medidas posteriores.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{No se registraron imprecisiones técnicas en la exposición del incidente de abril de 2025 ni en la explicación del ciclo de reinicios.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{Exposición oral con diagrama causal propio del incidente (lámina 16) y propuesta de recuperación aplicada a su PFC SGAC (lámina 20). Sin práctica individual registrada.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Explica por qué Asia-Pacífico mantuvo el servicio al no alcanzar el límite de memoria y cómo los reintentos agravaron la saturación; recomienda copias cifradas y pruebas de recuperación en SGAC.}
+
+\comunicaciondetalle{\casillamarcada}{\casillamarcada}{\casillavacia}{\casillamarcada}{\casillamarcada}{\casillavacia}{\casillamarcada}{Presentación de la cadena causal del incidente en lámina 16; sin registro de ronda de preguntas ni práctica individual.}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Basado en el informe oficial de incidente de Spotify Engineering [5] con formato IEEE verificable.}
+
+\niveles{2}{3}{2}{3}{3}{4}{\(7{,}1/10\)}
+
+\comentario{Fortaleza}{Estructuró la cadena causal, la mitigación y las medidas posteriores de la caída del 16 de abril de 2025 (láminas 15–16).}
+
+\comentario{Mejora}{Mostrar evidencia práctica de respaldo y restauración en el PFC SGAC para validar el tiempo de recuperación.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi

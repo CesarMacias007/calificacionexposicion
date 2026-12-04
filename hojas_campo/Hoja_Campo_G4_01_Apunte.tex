@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: presentación EXP-1 "Sistema analizado: Spotify" (diapositivas 1–4 y 20).
+\begin{hojadecampo}
+\identificacion{Grupo 4}{Apunte Pazmiño Washington German}{EXP-1 — Sistema analizado: Spotify}{26/11/2026}{13:50}{14:30}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{En las láminas 2–4 explica el tránsito desde infraestructura propia a Google Cloud mediante \textit{lift and shift}, detallando IaaS, PaaS (Pub/Sub, BigQuery, Dataflow), regiones (Europa, EE. UU., Asia-Pacífico), Envoy Proxy y Kubernetes mediante diagrama de arquitectura.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{El diagrama de la lámina 3 delimita explícitamente el alcance no documentado en las fuentes (entrega de audio CDN, protocolos internos y número de clústeres). No se registraron imprecisiones técnicas.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{Exposición oral con esquema visual de servidores y práctica ejecutada en sesión (\textit{Apunte dio práctica}). La lámina 4 contrasta Spotify frente a su PFC SREI (servidor único con punto único de fallo), restando consignar la salida exacta obtenida en la práctica.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Compara Spotify y SREI por ubicación, backend, datos y comportamiento ante fallos; en la lámina 20 propone separar el almacenamiento de archivos y mover PostgreSQL a un servicio administrado.}
+
+\comunicaciondetalle{\casillamarcada}{\casillamarcada}{\casillamarcada}{\casillamarcada}{\casillamarcada}{\casillamarcada}{\casillavacia}{Explicación visual de la arquitectura en Google Cloud; ejecutó práctica en sesión.}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Fuentes en formato IEEE verificables ([1]–[8]): Spotify Newsroom, SEC Form 6-K, Tanenbaum y van Steen, Google Cloud Blog, Spotify Engineering y Söylemez et al. (2022).}
+
+\niveles{3}{4}{3}{3}{4}{4}{\(8{,}9/10\)}
+
+\comentario{Fortaleza}{Explicó mediante diagrama propio (láminas 3–4) la migración de Spotify a Google Cloud frente a su PFC SREI y ejecutó práctica en sesión.}
+
+\comentario{Mejora}{Consignar en los apuntes los comandos, salida observada y caso de fallo ejecutado durante la demostración práctica.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi

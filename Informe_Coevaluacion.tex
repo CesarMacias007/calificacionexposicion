@@ -205,6 +205,111 @@ Material de consulta: \url{https://github.com/jloors13/GA-SUM-02-EXP-1-RPC-gRPC-
 El equipo LPQZ contextualizó casos de arquitectura en Netflix (Eureka, gRPC, EVCache y PlayAPI en las láminas 3–13) junto con trade-offs frente a YouTube/TPU. Como mejora urgente, deben ceñirse a una sola ficha sin mezclar REST/GraphQL, ejecutar una demostración en vivo entre procesos distintos con fallo controlado y evitar la lectura de láminas para responder con precisión a las preguntas del docente.
 
 \clearpage
+\section{Grupo 4 (Apunte, Cedeño, Mendoza, Muñoz)}
+\textbf{Identificación.}
+Evaluador: Cesar Macias \textbar{} Equipo del evaluador: BCM \textbar{} Equipo evaluado: Grupo 4 (Apunte, Cedeño, Mendoza, Muñoz)\par
+Tema: EXP-1 — Sistema analizado: Spotify \textbar{} Fecha de la sesión: 26/11/2026\par
+Hora de inicio: 13:50 \textbar{} Hora de fin: 14:30 (40 min)\par
+Material de consulta: Presentación EXP-1 (\textit{Sistema analizado: Spotify}) y apuntes de clase del evaluador.
+
+\textbf{Definición de lo expuesto.} Presentan el análisis distribuido de Spotify: evolución desde infraestructura propia hacia Google Cloud (IaaS con \textit{lift and shift} y PaaS con Pub/Sub, BigQuery y Dataflow), arquitectura regional con Envoy Proxy y Kubernetes, transparencias de acceso, ubicación, replicación y fallos, teorema CAP y PACELC aplicados al caso de Padlock en Cassandra, comunicación cliente-servidor (Web API HTTPS y mensajería asíncrona), detección y recuperación ante la caída del 16 de abril de 2025, y comparación crítica frente a SoundCloud (Roshi).
+
+\begin{samepage}
+\subsection{Apunte Pazmiño Washington German}
+\textbf{D1 Cumplimiento de la guía (3/4).} Exposición de introducción, nube y comparación con su PFC registrada, acompañada de práctica ejecutada en sesión.
+
+\textbf{D2 Fundamentación conceptual (4/4).} En las láminas 2–4 explica el tránsito desde infraestructura propia a Google Cloud mediante \textit{lift and shift}, detallando IaaS, PaaS (Pub/Sub, BigQuery, Dataflow), regiones (Europa, EE. UU., Asia-Pacífico), Envoy Proxy y Kubernetes mediante diagrama de arquitectura. \textit{Imprecisiones.} El diagrama de la lámina 3 delimita explícitamente el alcance no documentado en las fuentes (CDN de audio, protocolos internos y número de clústeres).
+
+\textbf{D3 Desarrollo técnico (3/4).} Presentó diagrama arquitectónico propio, contraste frente a su PFC SREI (servidor único con punto único de fallo) y ejecutó práctica en sesión, quedando por consignar el detalle de la salida obtenida.
+
+\textbf{D4 Análisis y recomendación (3/4).} Compara Spotify y SREI por ubicación, backend, almacenamiento y comportamiento ante fallos; en la lámina 20 propone separar el almacenamiento de archivos y mover PostgreSQL a un servicio administrado.
+
+\textbf{D5 Comunicación (4/4).} Explicación visual de la arquitectura de servidores y servicios en Google Cloud; ejecutó práctica en sesión.
+
+\textbf{D6 Fuentes (4/4).} Referencias en formato IEEE verificables ([1]–[8]): Spotify Newsroom, SEC Form 6-K, Tanenbaum y van Steen, Google Cloud Blog, Spotify Engineering y Söylemez et al. (2022).
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 3+20\cdot 4+15\cdot 3+20\cdot 3+25\cdot 4+10\cdot 4}{4}\times 0{,}1=\frac{355}{4}\times 0{,}1=8{,}9/10.\]
+
+\textbf{Fortaleza.} Explicó mediante diagrama propio (láminas 3–4) la migración de Spotify a Google Cloud frente a su PFC SREI y ejecutó práctica en sesión.
+
+\textbf{Mejora.} Consignar en los apuntes los comandos, salida observada y caso de fallo ejecutado durante la demostración práctica.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Cedeño Intriago Jilmar Jesus}
+\textbf{D1 Cumplimiento de la guía (2/4).} Exposición de acceso, replicación, fallos y comunicación cliente-servidor registrada. Sin práctica individual confirmada.
+
+\textbf{D2 Fundamentación conceptual (4/4).} Las láminas 5–6 abordan transparencias de acceso, ubicación, replicación y fallos (incluyendo \textit{Offline Backup}); las láminas 13–14 diferencian solicitud–respuesta HTTPS (\texttt{GET /v1/search}) de mensajería asíncrona en Google Cloud Pub/Sub. \textit{Imprecisiones.} La lámina 6 señala expresamente que la replicación entre servidores no consta en las fuentes consultadas.
+
+\textbf{D3 Desarrollo técnico (2/4).} Exposición oral apoyada en un diagrama propio de flujo de solicitudes y eventos (lámina 14) y aplicación al PFC (cola de mensajes para validar PDFs). Sin práctica individual confirmada en el registro.
+
+\textbf{D4 Análisis y recomendación (3/4).} Contrasta el flujo síncrono de la Web API respecto al desacoplamiento asíncrono por eventos en Pub/Sub, trasladando el patrón al sistema de pre-sustentaciones (lámina 20).
+
+\textbf{D5 Comunicación (3/4).} Exposición apoyada en esquema visual propio; sin registro de ronda de preguntas ni práctica individual.
+
+\textbf{D6 Fuentes (4/4).} Referencias en formato IEEE verificables ([5], [6], [9]–[13], [20]): Spotify Engineering, Spotify for Developers y artículos académicos con DOI.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 2+20\cdot 4+15\cdot 2+20\cdot 3+25\cdot 3+10\cdot 4}{4}\times 0{,}1=\frac{305}{4}\times 0{,}1=7{,}6/10.\]
+
+\textbf{Fortaleza.} Diferenció las transparencias distribuidas y los flujos síncrono/asíncrono en Spotify mediante diagrama propio (lámina 14).
+
+\textbf{Mejora.} Incluir una demostración práctica en vivo de publicación/consumo de mensajes en cola o consulta HTTPS.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Mendoza Villarroel Elian Jossue}
+\textbf{D1 Cumplimiento de la guía (2/4).} Exposición de CAP, PACELC, caso Padlock y comparación con SoundCloud registrada. Sin práctica individual confirmada.
+
+\textbf{D2 Fundamentación conceptual (4/4).} Las láminas 7–11 explican CAP (CP vs AP), PACELC y el caso Padlock sobre Apache Cassandra (lecturas \texttt{LOCAL\_ONE} con reintento \texttt{LOCAL\_QUORUM}, tendencia PA/EL); las láminas 17–19 explican la arquitectura CRDT LWW de Roshi en SoundCloud. \textit{Imprecisiones.} La lámina 19 advierte expresamente que las latencias de Spotify (p95) y SoundCloud (p99) corresponden a cargas y percentiles distintos.
+
+\textbf{D3 Desarrollo técnico (2/4).} Presenta evidencia técnica documentada de prueba de carga en Cassandra de 3 y 6 nodos (lámina 12) y aplicación al PFC (lámina 20). Sin ejecución práctica individual registrada.
+
+\textbf{D4 Análisis y recomendación (4/4).} Comparación estructurada de Spotify frente a SoundCloud (Roshi) con métricas de disponibilidad (99,95\,\%) y latencia, evaluando compromisos y trasladando el balance C/L a réplicas de lectura en su PFC.
+
+\textbf{D5 Comunicación (3/4).} Tablas comparativas y postura crítica documentada; sin registro de ronda de preguntas ni práctica individual.
+
+\textbf{D6 Fuentes (4/4).} Referencias en formato IEEE verificables ([14]–[19], [22]–[25]): literatura académica con DOI, Spotify Engineering y SoundCloud Backstage.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 2+20\cdot 4+15\cdot 2+20\cdot 4+25\cdot 3+10\cdot 4}{4}\times 0{,}1=\frac{325}{4}\times 0{,}1=8{,}1/10.\]
+
+\textbf{Fortaleza.} Integró CAP y PACELC al caso Padlock (láminas 10–12) y comparó Spotify frente a SoundCloud advirtiendo la diferencia de percentiles (lámina 19).
+
+\textbf{Mejora.} Complementar el análisis documental con una ejecución práctica en clase que muestre lecturas bajo partición o réplicas.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Muñoz Vera Melanie Michelle}
+\textbf{D1 Cumplimiento de la guía (2/4).} Exposición de detección y recuperación de fallos y caída del 16 de abril de 2025 registrada. Sin práctica individual confirmada.
+
+\textbf{D2 Fundamentación conceptual (3/4).} Las láminas 15–16 explican la detección en el perímetro (Envoy), el bucle de reinicios al superar el límite de memoria en Kubernetes y la recuperación ante la caída del 16 de abril de 2025 (12:20–15:45 UTC). \textit{Imprecisiones.} No se registraron imprecisiones técnicas en sus láminas.
+
+\textbf{D3 Desarrollo técnico (2/4).} Exposición oral con diagrama causal propio del incidente (lámina 16) y propuesta de respaldo y recuperación aplicada a su PFC SGAC (lámina 20). Sin práctica individual confirmada.
+
+\textbf{D4 Análisis y recomendación (3/4).} Explica por qué Asia-Pacífico mantuvo el servicio por su menor carga y cómo los reintentos agravaron la saturación; recomienda copias cifradas y pruebas de recuperación en SGAC.
+
+\textbf{D5 Comunicación (3/4).} Presentación de la cadena causal del incidente en la lámina 16; sin registro de ronda de preguntas ni práctica individual.
+
+\textbf{D6 Fuentes (4/4).} Basado en el informe oficial de incidente de Spotify Engineering [5] con formato IEEE verificable.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 2+20\cdot 3+15\cdot 2+20\cdot 3+25\cdot 3+10\cdot 4}{4}\times 0{,}1=\frac{285}{4}\times 0{,}1=7{,}1/10.\]
+
+\textbf{Fortaleza.} Estructuró la cadena causal, la mitigación y las medidas posteriores de la caída del 16 de abril de 2025 (láminas 15–16).
+
+\textbf{Mejora.} Mostrar evidencia práctica de respaldo y restauración en el PFC SGAC para validar el tiempo de recuperación.
+
+\end{samepage}
+
+\textbf{Retroalimentación al equipo.}
+El Grupo 4 documentó la arquitectura de Spotify en Google Cloud con diagramas propios (láminas 3, 14 y 16), comparó criterios CAP/PACELC frente a SoundCloud advirtiendo diferencias de percentiles (lámina 19) y presentó una práctica de servidor por parte de Apunte. Como mejora, conviene incorporar ejecuciones prácticas en vivo para los bloques de mensajería Pub/Sub, lectura bajo partición en Cassandra y restauración de respaldos en los PFC.
+
+\clearpage
 \section{Declaración de autoría y cumplimiento del encuadre}
 Yo, \textbf{Cesar Macias} (integrante del \textbf{Equipo BCM}, Carrera de Software, paralelo B), declaro que la presente coevaluación fue elaborada de forma estrictamente individual a partir de la observación presencial de los equipos expuestos en sesión, excluyendo a mi propio equipo conforme al encuadre de la actividad.
 

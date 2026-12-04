@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: presentación EXP-1 "Sistema analizado: Spotify" (diapositivas 7–12 y 17–20).
+\begin{hojadecampo}
+\identificacion{Grupo 4}{Mendoza Villarroel Elian Jossue}{EXP-1 — Sistema analizado: Spotify}{26/11/2026}{13:50}{14:30}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{Las láminas 7–11 explican CAP (CP vs AP), PACELC y el caso Padlock en Apache Cassandra (lecturas \texttt{LOCAL\_ONE} con reintento \texttt{LOCAL\_QUORUM}, tendencia PA/EL); las láminas 17–19 explican Roshi (CRDT LWW) en SoundCloud.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{La lámina 19 advierte expresamente que las cifras de latencia entre Spotify (p95) y SoundCloud (p99) proceden de cargas y percentiles distintos, evitando falsas equivalencias.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{Exposición oral respaldada por evidencia técnica documentada de prueba de carga en Cassandra de 3 y 6 nodos (lámina 12) y aplicación al PFC (lámina 20). Sin práctica individual registrada.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Contrasta Spotify y SoundCloud (Roshi) en arquitectura, almacenamiento, consistencia, disponibilidad (99,95\,\%) y latencia medida, trasladando el balance C/L a réplicas de lectura en su PFC.}
+
+\comunicaciondetalle{\casillamarcada}{\casillamarcada}{\casillavacia}{\casillamarcada}{\casillamarcada}{\casillavacia}{\casillamarcada}{Tablas comparativas y postura crítica documentada; sin registro de ronda de preguntas ni práctica individual.}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Fuentes en formato IEEE verificables ([14]–[19], [22]–[25]): literatura con DOI, documentación técnica de Spotify Engineering (Padlock, Cassandra) y SoundCloud Backstage.}
+
+\niveles{2}{4}{2}{4}{3}{4}{\(8{,}1/10\)}
+
+\comentario{Fortaleza}{Integró CAP y PACELC al caso Padlock (láminas 10–12) y comparó Spotify frente a SoundCloud advirtiendo la diferencia de percentiles (lámina 19).}
+
+\comentario{Mejora}{Complementar el análisis documental con una ejecución práctica en clase que muestre lecturas bajo partición o réplicas.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi

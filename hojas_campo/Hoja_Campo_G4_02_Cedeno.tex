@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: presentación EXP-1 "Sistema analizado: Spotify" (diapositivas 5–6, 13–14 y 20).
+\begin{hojadecampo}
+\identificacion{Grupo 4}{Cedeño Intriago Jilmar Jesus}{EXP-1 — Sistema analizado: Spotify}{26/11/2026}{13:50}{14:30}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{Las láminas 5–6 abordan transparencias de acceso, ubicación, replicación y fallos (incluyendo \textit{Offline Backup}); las láminas 13–14 diferencian solicitud–respuesta HTTPS (\texttt{GET /v1/search}) de mensajería asíncrona en Google Cloud Pub/Sub.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{La lámina 6 señala expresamente que la replicación entre servidores no consta en las fuentes consultadas. No se registraron imprecisiones técnicas en sus bloques.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{Exposición oral con diagrama propio de flujos de solicitudes y eventos (lámina 14) y aplicación al PFC (cola de mensajes para validar PDFs). Sin práctica individual confirmada en el registro.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Distingue el flujo síncrono cliente-servidor de la Web API respecto al desacoplamiento asíncrono por eventos con Pub/Sub, aplicándolo a su sistema de pre-sustentaciones (lámina 20).}
+
+\comunicaciondetalle{\casillamarcada}{\casillamarcada}{\casillavacia}{\casillamarcada}{\casillamarcada}{\casillavacia}{\casillamarcada}{Exposición apoyada en esquema visual propio; sin registro de ronda de preguntas ni práctica individual.}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Fuentes en formato IEEE verificables ([5], [6], [9]–[13], [20]): Spotify Engineering, Spotify for Developers y artículos académicos de ACM/Elsevier con DOI.}
+
+\niveles{2}{4}{2}{3}{3}{4}{\(7{,}6/10\)}
+
+\comentario{Fortaleza}{Diferenció las transparencias distribuidas y los flujos síncrono/asíncrono en Spotify mediante diagrama propio (lámina 14).}
+
+\comentario{Mejora}{Incluir una demostración práctica en vivo de publicación/consumo de mensajes en cola o consulta HTTPS.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi
