@@ -11,13 +11,14 @@ Repositorio de coevaluación individual de exposiciones de la asignatura **Aplic
 - `Hojas_Campo_Coevaluacion.tex` / `Hojas_Campo_Coevaluacion.pdf`: Compilación conjunta de las fichas transcritas desde `hojas_campo/`.
 - `Formato_Hoja_Campo.tex`: Plantilla LaTeX compartida para las fichas individuales en blanco y negro.
 - `Caratula_SGA.tex` / `Caratula_SGA.pdf`: Carátula de una sola página para la entrega en el SGA con la URL completa del repositorio en una línea.
+- `assets/`: Logotipos institucionales (`logo_uteq.png` y `logo_fcc.png`) empleados en `Caratula_SGA.tex`.
 - `hojas_campo/`: Fichas individuales en `.tex` y fotografías/escaneos legibles de las hojas de campo manuscritas observadas en sesión.
 
 ## Instrucciones de compilación
 
 - **Compilador requerido:** `pdfLaTeX` (MiKTeX o TeX Live).
 - **Archivo principal:** `Informe_Coevaluacion.tex` (junto con `Hojas_Campo_Coevaluacion.tex` y `Caratula_SGA.tex`).
-- **Dependencias LaTeX:** `fontenc`, `inputenc`, `babel` (opción `spanish`), `lmodern`, `geometry`, `amsmath`, `hyperref`, `xcolor` (opción `table`), `tabularx`, `array`, `amssymb`, `tcolorbox`.
+- **Dependencias LaTeX:** `fontenc`, `inputenc`, `babel` (opción `spanish`), `lmodern`, `mathptmx`, `geometry`, `amsmath`, `hyperref`, `xcolor` (opción `table`), `graphicx`, `tikz`, `tabularx`, `array`, `amssymb`, `tcolorbox`.
 
 Ejecutar dos pasadas desde la raíz del repositorio para resolver referencias y marcadores:
 
