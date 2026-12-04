@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[margin=2.35cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+
+\begin{document}
+\begin{center}
+  {\Large\bfseries Informe de coevaluación de exposiciones\par}
+  GA-EXP-02 -- FORM \textbar{} Aplicaciones Distribuidas (ISR-701)\par
+  Cesar Macias \textbar{} Equipo BCM \textbar{} Carrera de Software, Paralelo B\par
+  Segundo Periodo Académico Ordinario 2026--2027
+\end{center}
+
+El cálculo de la rúbrica pondera los niveles asignados en D1--D6 mediante la fórmula de la guía, con resultado redondeado a 1 decimal:
+\[\text{Nota sugerida}=\frac{10\cdot D_1+20\cdot D_2+15\cdot D_3+20\cdot D_4+25\cdot D_5+10\cdot D_6}{4}\times 0{,}1.\]
+
+\section{Equipo BMR}
+\textbf{Identificación.}
+Evaluador: Cesar Macias \textbar{} Equipo del evaluador: BCM \textbar{} Equipo evaluado: BMR\par
+Tema: T6 — Servicios web: SOAP y REST \textbar{} Fecha de la sesión: 26/11/2026\par
+Hora de inicio: 12:30 \textbar{} Hora de fin: 13:10 (40 min)\par
+Material de consulta: \url{https://github.com/DALBEZ-ROG/AD-EXP-1-BMR}
+
+\begin{samepage}
+\subsection{Benites Pérez Dariem Alberto}
+\textbf{D1 Cumplimiento de la guía (2/4).} Exposición oral de los bloques asignados sin demostración práctica ejecutada durante la sesión.
+
+\textbf{D2 Fundamentación conceptual (3/4).} En las láminas 4–6 diferencia SOAP —basado en sobres XML, contratos WSDL y manejo de fallos con SOAP Fault— frente a un estilo REST centrado en recursos identificados por URI y operados mediante verbos HTTP. \textit{Imprecisiones.} En la lámina 5 se ejemplifica REST únicamente con JSON; falta precisar que un mismo recurso admite distintas representaciones.
+
+\textbf{D3 Desarrollo técnico (2/4).} Exposición sin ejecución en vivo entre procesos durante la clase. Las láminas 15–17 documentan consultas de estado por REST y SOAP en PresustentacionesAWPS e incluyen el tratamiento en código de solicitudes inexistentes.
+
+\textbf{D4 Análisis y recomendación (4/4).} La lámina 17 reporta 200 pruebas comparativas: REST promedió 2,99 ms con respuestas de 252 bytes, frente a 3,78 ms y 703 bytes en SOAP. Recomienda REST para sondeos periódicos desde Angular y SOAP cuando se requiere contrato WSDL.
+
+\textbf{D5 Comunicación (4/4).} Se marcaron los cinco indicadores de comunicación en la ficha; no quedó consignada ninguna pregunta formulada en la ronda de sesión.
+
+\textbf{D6 Fuentes (3/4).} Documentos del W3C para SOAP y WSDL, tesis de Fielding sobre REST y especificación OpenAPI ([1], [2], [7] y [9]).
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 2+20\cdot 3+15\cdot 2+20\cdot 4+25\cdot 4+10\cdot 3}{4}\times 0{,}1=\frac{320}{4}\times 0{,}1=8{,}0/10.\]
+
+\textbf{Fortaleza.} Contrastó una misma operación bajo dos métricas medibles (latencia en ms y tamaño en bytes en la lámina 17) y las vinculó a Angular y WSDL.
+
+\textbf{Mejora.} Ejecutar ambas peticiones en vivo entre cliente y servidor durante la sesión y mostrar la salida real ante un identificador no registrado.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Mendoza Bermello Angello Agustín}
+\textbf{D1 Cumplimiento de la guía (2/4).} Intervención oral sobre su bloque temático sin demostración práctica en vivo.
+
+\textbf{D2 Fundamentación conceptual (3/4).} Las láminas 7–9 abordan las transparencias distribuidas, los modelos CAP y PACELC, y el esquema asíncrono en dos etapas de Globalping (un POST lanza la medición y un GET consulta el resultado). \textit{Imprecisiones.} En la lámina 8 ilustra CAP con la caída de un nodo PostgreSQL; corresponde explicar el compromiso entre consistencia y disponibilidad ante una partición de red entre réplicas.
+
+\textbf{D3 Desarrollo técnico (2/4).} Exposición sin práctica ejecutada en sesión. Las láminas 19–20 detallan el acceso en SGIRI y el respaldo que retiene la última respuesta válida cuando Globalping deja de responder.
+
+\textbf{D4 Análisis y recomendación (3/4).} SGIRI sondea resultados cada dos segundos; mantener en caché la última respuesta conserva el mapa operativo durante un fallo externo, asumiendo la posibilidad de servir información desfasada.
+
+\textbf{D5 Comunicación (4/4).} Se marcaron los cinco indicadores de comunicación en la ficha; no quedó consignada ninguna pregunta formulada en la ronda de sesión.
+
+\textbf{D6 Fuentes (3/4).} Reporte de AWS acerca de consistencia de lectura en DynamoDB y publicación de Abadi sobre PACELC ([10]–[12]).
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 2+20\cdot 3+15\cdot 2+20\cdot 3+25\cdot 4+10\cdot 3}{4}\times 0{,}1=\frac{300}{4}\times 0{,}1=7{,}5/10.\]
+
+\textbf{Fortaleza.} Asoció la estrategia de respaldo de SGIRI (láminas 19–20) con el compromiso de mostrar datos potencialmente antiguos durante un fallo.
+
+\textbf{Mejora.} Provocar en vivo la desconexión de Globalping y exhibir simultáneamente la bitácora del intento fallido y la marca temporal del dato respaldado.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Rivas Piloso Dayver Yahir}
+\textbf{D1 Cumplimiento de la guía (2/4).} Exposición teórica sin demostración práctica ejecutada en sesión.
+
+\textbf{D2 Fundamentación conceptual (3/4).} Las láminas 10 y 22–23 vinculan los códigos de estado HTTP y la propiedad de idempotencia con la tolerancia a reintentos, diferenciando GET y PUT frente a un POST que inserta una observación. \textit{Imprecisiones.} La línea de tiempo del incidente de AWS en la lámina 11 registra marcas horarias sin especificar el huso horario.
+
+\textbf{D3 Desarrollo técnico (2/4).} Exposición oral sin demostración práctica en clase. La lámina 23 muestra el retorno 404 ante recursos ausentes y el código 304 en peticiones condicionales mediante ETag.
+
+\textbf{D4 Análisis y recomendación (3/4).} Las láminas 13–14 contrastan contratos, tratamiento de errores, aprovechamiento de caché y peso de carga útil; sugieren SOAP para esquemas rígidos (facturación electrónica) y REST en clientes web o móviles con caché HTTP.
+
+\textbf{D5 Comunicación (4/4).} Se marcaron los cinco indicadores de comunicación en la ficha; no quedó consignada ninguna pregunta formulada en la ronda de sesión.
+
+\textbf{D6 Fuentes (3/4).} Especificaciones RFC 9110 y RFC 9111 junto al informe de incidente de AWS ([8], [10] y [13]).
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 2+20\cdot 3+15\cdot 2+20\cdot 3+25\cdot 4+10\cdot 3}{4}\times 0{,}1=\frac{300}{4}\times 0{,}1=7{,}5/10.\]
+
+\textbf{Fortaleza.} Explicó en las láminas 10 y 22–23 cómo la falta de idempotencia en un POST repetido podría duplicar observaciones del director.
+
+\textbf{Mejora.} Demostrar en ejecución real una petición hacia un documento inexistente y una validación con ETag para verificar las respuestas 404 y 304.
+
+\end{samepage}
+
+\textbf{Retroalimentación al equipo.}
+El equipo BMR presentó una comparativa cuantitativa clara entre REST y SOAP (200 consultas en lámina 17) junto con casos reales de los PFC en las láminas 15–20 (PresustentacionesAWPS y SGIRI). Como mejora prioritaria, deben ejecutar las peticiones en vivo durante la exposición mostrando códigos 404/304 y la respuesta ante la caída simulada de Globalping, además de precisar los ejemplos de CAP con partición de red (lámina 8) y la zona horaria del incidente AWS (lámina 11).
+
+\clearpage
+\section{Declaración de autoría y cumplimiento del encuadre}
+Yo, \textbf{Cesar Macias} (integrante del \textbf{Equipo BCM}, Carrera de Software, paralelo B), declaro que la presente coevaluación fue elaborada de forma estrictamente individual a partir de la observación presencial de los equipos expuestos en sesión, excluyendo a mi propio equipo conforme al encuadre de la actividad.
+
+Durante la jornada de exposiciones se respetaron las normas establecidas: no se grabó audio ni video a los expositores, no se interrumpió fuera de los turnos habilitados por el docente, no se acordaron niveles ni evidencias con otros evaluadores y no se copió ni compartió el informe. Cada calificación asignada se respalda en hechos observables de las exposiciones y en las hojas de campo registradas en la carpeta \texttt{hojas\_campo/}, aplicando la ponderación D1--D6 y el redondeo a un decimal establecidos en la rúbrica.
+
+\end{document}

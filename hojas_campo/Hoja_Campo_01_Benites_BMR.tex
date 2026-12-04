@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: https://github.com/DALBEZ-ROG/AD-EXP-1-BMR
+\begin{hojadecampo}
+\identificacion{BMR}{Benites Pérez Dariem Alberto}{T6 — Servicios web: SOAP y REST}{26/11/2026}{12:30}{13:10}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{En las láminas 4–6 diferencia SOAP —basado en sobres XML, contratos WSDL y manejo de fallos con SOAP Fault— frente a un estilo REST centrado en recursos identificados por URI y operados mediante verbos HTTP.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{En la lámina 5 se ejemplifica REST únicamente con JSON; falta precisar que un mismo recurso puede serializarse en distintos formatos de representación.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{Presentación oral sin demostración en vivo durante la sesión. Las láminas 15–17 ilustran consultas de estado por REST y SOAP en PresustentacionesAWPS e incluyen el manejo en código de peticiones inexistentes.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{La lámina 17 resume 200 pruebas comparativas: REST promedió 2,99 ms con respuestas de 252 bytes, frente a 3,78 ms y 703 bytes en SOAP. Sugiere usar REST para sondeos frecuentes desde Angular y reservar SOAP para integraciones que exijan WSDL.}
+
+\comunicacion{\(\square\)}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Documentos del W3C para SOAP y WSDL, tesis de Fielding sobre REST y especificación OpenAPI ([1], [2], [7] y [9]).}
+
+\niveles{2}{3}{2}{4}{4}{3}{\(8{,}0/10\)}
+
+\comentario{Fortaleza}{Contrastó una misma operación bajo dos métricas medibles (latencia en ms y tamaño en bytes en lámina 17) y las vinculó a Angular y WSDL.}
+
+\comentario{Mejora}{Ejecutar ambas peticiones en vivo entre cliente y servidor durante la sesión y mostrar la salida real ante un identificador no registrado.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi

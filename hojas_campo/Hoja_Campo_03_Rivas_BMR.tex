@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: https://github.com/DALBEZ-ROG/AD-EXP-1-BMR
+\begin{hojadecampo}
+\identificacion{BMR}{Rivas Piloso Dayver Yahir}{T6 — Servicios web: SOAP y REST}{26/11/2026}{12:30}{13:10}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{Las láminas 10 y 22–23 vinculan los códigos de estado HTTP y la propiedad de idempotencia con la tolerancia a reintentos, diferenciando GET y PUT frente a un POST que inserta una observación.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{La línea de tiempo del incidente de AWS mostrada en la lámina 11 registra marcas horarias sin especificar el huso horario.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{Exposición teórica sin práctica ejecutada en sesión. La lámina 23 muestra el retorno 404 ante recursos ausentes y el código 304 en peticiones condicionales mediante ETag.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Las láminas 13–14 contrastan contratos, tratamiento de errores, aprovechamiento de caché y peso de carga útil; sugieren SOAP para esquemas rígidos (facturación electrónica) y REST en clientes web o móviles con caché HTTP.}
+
+\comunicacion{\(\square\)}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Especificaciones RFC 9110 y RFC 9111 junto al informe de incidente de AWS ([8], [10] y [13]).}
+
+\niveles{2}{3}{2}{3}{4}{3}{\(7{,}5/10\)}
+
+\comentario{Fortaleza}{Explicó en las láminas 10 y 22–23 cómo la falta de idempotencia en un POST repetido podría duplicar observaciones del director.}
+
+\comentario{Mejora}{Demostrar en ejecución real una petición hacia un documento inexistente y una validación con ETag para verificar las respuestas 404 y 304.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi
