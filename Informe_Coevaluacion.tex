@@ -100,6 +100,111 @@ Material de consulta: \url{https://github.com/DALBEZ-ROG/AD-EXP-1-BMR}
 El equipo BMR presentó una comparativa cuantitativa clara entre REST y SOAP (200 consultas en lámina 17) junto con casos reales de los PFC en las láminas 15–20 (PresustentacionesAWPS y SGIRI). Como mejora prioritaria, deben ejecutar las peticiones en vivo durante la exposición mostrando códigos 404/304 y la respuesta ante la caída simulada de Globalping, además de precisar los ejemplos de CAP con partición de red (lámina 8) y la zona horaria del incidente AWS (lámina 11).
 
 \clearpage
+\section{Equipo LPQZ}
+\textbf{Identificación.}
+Evaluador: Cesar Macias \textbar{} Equipo del evaluador: BCM \textbar{} Equipo evaluado: LPQZ\par
+Tema: T1–T3 — RPC / gRPC / RMI (enfoque Netflix) \textbar{} Fecha de la sesión: 26/11/2026\par
+Hora de inicio: 13:10 \textbar{} Hora de fin: 13:50 (40 min; tramo observado en sesión/video: 18:53--42:08)\par
+Material de consulta: \url{https://github.com/jloors13/GA-SUM-02-EXP-1-RPC-gRPC-RMI}
+
+\textbf{Definición de lo expuesto.} Presentan sistemas distribuidos centrados en el caso de Netflix (organización por regiones, streaming, descubrimiento/registro de servicios tipo Eureka, balanceo del lado del cliente, menciones a REST/GraphQL/RPC, archivos de contrato, deadlines con paginación/cursor, precarga, incidentes de saturación y transmisión en vivo, CAP/PACELC y comparación frente a la infraestructura de video de YouTube/TPU).
+
+\begin{samepage}
+\subsection{Pozo Castillo Steven Fernando}
+\textbf{D1 Cumplimiento de la guía (1/4).} No incluye demostración en vivo ni comparación estructurada completa ajustada a una sola ficha.
+
+\textbf{D2 Fundamentación conceptual (2/4).} Menciona conceptos de comunicación remota, contratos en Protocol Buffers, llamadas unarias gRPC en Netflix, deadlines y CAP/PACELC. \textit{Imprecisiones.} Mezcla temas fuera de ficha (como GraphQL/REST) y presenta imprecisiones/dudas ante preguntas del docente; el diagrama de la diapositiva 7 se limita a Media Understanding Platform.
+
+\textbf{D3 Desarrollo técnico (1/4).} No hay ejecución en vivo entre procesos distintos ni prueba de fallo en ejecución (la exposición se cierra señalando ausencia de práctica).
+
+\textbf{D4 Análisis y recomendación (2/4).} Expone trade-offs de latencia, disponibilidad y consistencia en el contexto de Netflix y su comparación con YouTube/TPU, con recomendación general.
+
+\textbf{D5 Comunicación (1/4).} Se observa lectura de diapositivas, respuestas poco claras ante cuestionamientos y cierre abrupto en el minuto 42:08.
+
+\textbf{D6 Fuentes (3/4).} Referencia fuentes y casos (reportes/blog de Netflix, documentación oficial de gRPC y trabajos académicos), aunque con formato irregular.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 1+20\cdot 2+15\cdot 1+20\cdot 2+25\cdot 1+10\cdot 3}{4}\times 0{,}1=\frac{160}{4}\times 0{,}1=4{,}0/10.\]
+
+\textbf{Fortaleza.} Abordó contratos y llamadas remotas dentro del caso Netflix (láminas 7–8) junto con criterios de latencia y plazos.
+
+\textbf{Mejora.} Ajustarse a una sola ficha sin mezclar REST/GraphQL, ejecutar una práctica en vivo entre procesos con fallo controlado y responder con precisión.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Quintero Rico Luis David}
+\textbf{D1 Cumplimiento de la guía (1/4).} No incluye demostración en vivo ni comparación estructurada completa ajustada a una sola ficha.
+
+\textbf{D2 Fundamentación conceptual (2/4).} Menciona conceptos de comunicación remota, organización por regiones, streaming, CAP/PACELC en EVCache y deadlines. \textit{Imprecisiones.} Mezcla temas fuera de ficha (como GraphQL/REST) y presenta imprecisiones/dudas ante preguntas del docente; en la diapositiva 10 falta explicitar el referente de eficiencia frente a YouTube/TPU.
+
+\textbf{D3 Desarrollo técnico (1/4).} No hay ejecución en vivo entre procesos distintos ni prueba de fallo en ejecución (la exposición se cierra señalando ausencia de práctica).
+
+\textbf{D4 Análisis y recomendación (2/4).} Expone trade-offs de latencia, disponibilidad y consistencia en el contexto de Netflix (EVCache) y su comparación con YouTube/TPU, con recomendación general.
+
+\textbf{D5 Comunicación (1/4).} Se observa lectura de diapositivas, respuestas poco claras ante cuestionamientos y cierre abrupto en el minuto 42:08.
+
+\textbf{D6 Fuentes (3/4).} Referencia fuentes y casos (reportes/blog de Netflix sobre EVCache y material de Google/YouTube), aunque con formato irregular.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 1+20\cdot 2+15\cdot 1+20\cdot 2+25\cdot 1+10\cdot 3}{4}\times 0{,}1=\frac{160}{4}\times 0{,}1=4{,}0/10.\]
+
+\textbf{Fortaleza.} Expuso trade-offs de latencia y consistencia entre Netflix EVCache y la infraestructura de YouTube (láminas 9–10).
+
+\textbf{Mejora.} Evitar mezclar temas fuera de ficha, realizar una práctica en vivo entre procesos distintos y usar condiciones comparables con recomendación concreta.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Loor Suarez Jordan Josue}
+\textbf{D1 Cumplimiento de la guía (1/4).} No incluye demostración en vivo ni comparación estructurada completa ajustada a una sola ficha.
+
+\textbf{D2 Fundamentación conceptual (2/4).} Menciona conceptos de comunicación remota, descubrimiento/registro de servicios tipo Eureka, balanceo del lado del cliente y transparencia de acceso. \textit{Imprecisiones.} Mezcla temas fuera de ficha (como GraphQL/REST en la diapositiva 4) y presenta imprecisiones/dudas ante preguntas del docente sobre el alcance del estudio citado.
+
+\textbf{D3 Desarrollo técnico (1/4).} No hay ejecución en vivo entre procesos distintos ni prueba de fallo en ejecución (la exposición se cierra señalando ausencia de práctica).
+
+\textbf{D4 Análisis y recomendación (2/4).} Expone trade-offs de latencia, disponibilidad y consistencia en el contexto de Netflix (menciones a REST/GraphQL/gRPC) y su comparación con YouTube, con recomendación general.
+
+\textbf{D5 Comunicación (1/4).} Se observa lectura de diapositivas, respuestas poco claras ante cuestionamientos y cierre abrupto en el minuto 42:08.
+
+\textbf{D6 Fuentes (3/4).} Referencia fuentes y casos (reportes/blog de Netflix sobre Service Mesh y trabajos académicos como Niswar et al., 2024), aunque con formato irregular.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 1+20\cdot 2+15\cdot 1+20\cdot 2+25\cdot 1+10\cdot 3}{4}\times 0{,}1=\frac{160}{4}\times 0{,}1=4{,}0/10.\]
+
+\textbf{Fortaleza.} Abordó el descubrimiento de servicios tipo Eureka y el balanceo del lado del cliente en el caso Netflix (láminas 3–5).
+
+\textbf{Mejora.} Limitar la exposición a la ficha asignada sin mezclar REST/GraphQL, presentar demostración en vivo y evitar la lectura de diapositivas.
+
+\end{samepage}
+
+\begin{samepage}
+\subsection{Zambrano Triviño Leonel Leonidas}
+\textbf{D1 Cumplimiento de la guía (1/4).} No incluye demostración en vivo ni comparación estructurada completa ajustada a una sola ficha.
+
+\textbf{D2 Fundamentación conceptual (2/4).} Menciona deadlines con paginación/cursor, precarga en PlayAPI e incidentes de saturación y transmisión en vivo dentro del caso Netflix. \textit{Imprecisiones.} Mezcla temas fuera de ficha (como GraphQL/REST en el grupo) y presenta imprecisiones/dudas ante preguntas del docente sobre el alcance de las pruebas externas.
+
+\textbf{D3 Desarrollo técnico (1/4).} No hay ejecución en vivo entre procesos distintos ni prueba de fallo en ejecución (la exposición se cierra señalando ausencia de práctica).
+
+\textbf{D4 Análisis y recomendación (2/4).} Expone trade-offs de latencia, disponibilidad y consistencia (priorización de tareas esenciales sobre precargas) en el contexto de Netflix frente a YouTube, con recomendación general.
+
+\textbf{D5 Comunicación (1/4).} Se observa lectura de diapositivas, respuestas poco claras ante cuestionamientos y cierre abrupto en el minuto 42:08.
+
+\textbf{D6 Fuentes (3/4).} Referencia fuentes y casos (reportes/blog de Netflix, documentación gRPC y análisis externo de ThousandEyes), aunque con formato irregular.
+
+\textbf{Nota sugerida.}
+\[\frac{10\cdot 1+20\cdot 2+15\cdot 1+20\cdot 2+25\cdot 1+10\cdot 3}{4}\times 0{,}1=\frac{160}{4}\times 0{,}1=4{,}0/10.\]
+
+\textbf{Fortaleza.} Relacionó deadlines, paginación y descarte de precargas ante escenarios de saturación en Netflix (láminas 11–13).
+
+\textbf{Mejora.} Ejecutar una prueba en vivo entre procesos con fallo controlado, evitar la lectura y responder con precisión a las preguntas del docente.
+
+\end{samepage}
+
+\textbf{Retroalimentación al equipo.}
+El equipo LPQZ contextualizó casos de arquitectura en Netflix (Eureka, gRPC, EVCache y PlayAPI en las láminas 3–13) junto con trade-offs frente a YouTube/TPU. Como mejora urgente, deben ceñirse a una sola ficha sin mezclar REST/GraphQL, ejecutar una demostración en vivo entre procesos distintos con fallo controlado y evitar la lectura de láminas para responder con precisión a las preguntas del docente.
+
+\clearpage
 \section{Declaración de autoría y cumplimiento del encuadre}
 Yo, \textbf{Cesar Macias} (integrante del \textbf{Equipo BCM}, Carrera de Software, paralelo B), declaro que la presente coevaluación fue elaborada de forma estrictamente individual a partir de la observación presencial de los equipos expuestos en sesión, excluyendo a mi propio equipo conforme al encuadre de la actividad.
 

@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: https://github.com/jloors13/GA-SUM-02-EXP-1-RPC-gRPC-RMI
+\begin{hojadecampo}
+\identificacion{LPQZ}{Loor Suarez Jordan Josue}{T1–T3 — RPC / gRPC / RMI (enfoque Netflix)}{26/11/2026}{13:10}{13:50}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{Menciona conceptos de comunicación remota, descubrimiento/registro de servicios tipo Eureka, balanceo del lado del cliente y transparencia de acceso.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{Mezcla temas fuera de ficha (como GraphQL/REST en la diapositiva 4) y presenta imprecisiones/dudas ante preguntas del docente al explicar el alcance del estudio citado.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{No hay ejecución en vivo entre procesos distintos ni prueba de fallo en ejecución; la exposición se cierra al minuto 42:08 del video señalando ausencia de práctica y sin comparación ajustada a una sola ficha.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Expone trade-offs de latencia, disponibilidad y consistencia en el contexto de Netflix (menciones a REST/GraphQL/gRPC) y su comparación frente a YouTube, con recomendación general.}
+
+\comunicaciondetalle{\casillavacia}{\casillavacia}{\casillavacia}{\casillamarcada}{\casillavacia}{\casillavacia}{\casillamarcada}{Lectura de diapositivas, respuestas poco claras ante cuestionamientos del docente y cierre abrupto en el minuto 42:08 del video.}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Referencia fuentes y casos (reportes/blog de Netflix sobre Service Mesh y trabajos académicos como Niswar et al., 2024), aunque con formato irregular.}
+
+\niveles{1}{2}{1}{2}{1}{3}{\(4{,}0/10\)}
+
+\comentario{Fortaleza}{Abordó el descubrimiento de servicios tipo Eureka y el balanceo del lado del cliente en el caso Netflix (láminas 3–5).}
+
+\comentario{Mejora}{Limitar la exposición a la ficha asignada sin mezclar REST/GraphQL, presentar demostración en vivo y evitar la lectura de diapositivas.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi

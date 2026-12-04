@@ -1,0 +1,33 @@
+\ifdefined\CompilacionConjunta\else
+  \IfFileExists{Formato_Hoja_Campo.tex}
+    {\input{Formato_Hoja_Campo.tex}}
+    {\input{../Formato_Hoja_Campo.tex}}
+  \begin{document}
+\fi
+
+% Material de consulta: https://github.com/jloors13/GA-SUM-02-EXP-1-RPC-gRPC-RMI
+\begin{hojadecampo}
+\identificacion{LPQZ}{Zambrano Triviño Leonel Leonidas}{T1–T3 — RPC / gRPC / RMI (enfoque Netflix)}{26/11/2026}{13:10}{13:50}{40}
+
+\bloque{Conceptos de la ficha explicados correctamente (D2):}{2}{Menciona deadlines con paginación/cursor, precarga en PlayAPI e incidentes de saturación y transmisión en vivo dentro del caso Netflix.}
+
+\bloque{Errores de la lista u otras imprecisiones (diapositiva o minuto):}{2}{Mezcla temas fuera de ficha (como GraphQL/REST en el grupo) y presenta imprecisiones/dudas ante preguntas del docente sobre el alcance de las pruebas externas.}
+
+\bloque{Demostración: qué se ejecutó, en cuántos procesos o equipos, caso de fallo mostrado (D1, D3):}{2}{No hay ejecución en vivo entre procesos distintos ni prueba de fallo en ejecución; la exposición se cierra al minuto 42:08 del video señalando ausencia de práctica y sin comparación ajustada a una sola ficha.}
+
+\bloque{Comparación: alternativas y criterios medibles; recomendación y caso concreto (D3, D4):}{2}{Expone trade-offs de latencia, disponibilidad y consistencia (priorización de tareas esenciales sobre precargas) en el contexto de Netflix frente a YouTube, con recomendación general.}
+
+\comunicaciondetalle{\casillavacia}{\casillavacia}{\casillavacia}{\casillamarcada}{\casillavacia}{\casillavacia}{\casillamarcada}{Lectura de diapositivas, respuestas poco claras ante cuestionamientos del docente y cierre abrupto en el minuto 42:08 del video.}
+
+\bloque{Fuentes visibles en las diapositivas (D6):}{1}{Referencia fuentes y casos (reportes/blog de Netflix, documentación gRPC y análisis externo de ThousandEyes), aunque con formato irregular.}
+
+\niveles{1}{2}{1}{2}{1}{3}{\(4{,}0/10\)}
+
+\comentario{Fortaleza}{Relacionó deadlines, paginación y descarte de precargas ante escenarios de saturación en Netflix (láminas 11–13).}
+
+\comentario{Mejora}{Ejecutar una prueba en vivo entre procesos con fallo controlado, evitar la lectura y responder con precisión a las preguntas del docente.}
+\end{hojadecampo}
+
+\ifdefined\CompilacionConjunta\else
+  \end{document}
+\fi
